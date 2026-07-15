@@ -1,0 +1,16 @@
+.professor{
+    background-color: gold;
+    margin: 10px;
+    padding: 30px;
+    width: 400px;
+}
+.lindo{
+    border: solid blue;
+    padding: 28px;
+    width: 30px;
+    background-color: blue;
+    transition: all 2 ease-out;
+}
+.professor :hover{
+    transform: translateX(200px);
+}
